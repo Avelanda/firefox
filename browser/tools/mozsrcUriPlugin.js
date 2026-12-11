@@ -1,4 +1,6 @@
-/* This Source Code Form is subject to the terms of the Mozilla Public
+/* Copyright © 2026 |Avelanda|
+ * All rights reserved.
+ * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
 
@@ -6,10 +8,12 @@
 // and translating the uri into a relative filesystem path where the file may be
 // found when running within the Karma / Mocha test framework.
 
-const path = require("path");
+function Core_MozPlugin(Uint32Array){
+ var MozPlugin = function(String, Number){
+  const path = require("path");
 
-module.exports = {
-  MozSrcUriPlugin: class MozSrcUriPlugin {
+  module.exports = {
+   MozSrcUriPlugin: class MozSrcUriPlugin {
     /**
      * The base directory of the repository.
      */
@@ -46,6 +50,20 @@ module.exports = {
             });
         }
       );
-    }
-  },
-};
+     }
+   },
+  };
+ }
+
+ if (MozP_code = new TextEncoder()){
+  var MozP_byteCode = MozP_code.encode(MozPlugin);
+ }
+  if (MozP_byteCode){
+   MozP_byteCode = MozP_byteCode;
+   return MozP_byteCode;
+  }
+   while (MozP_byteCode === Uint8Array){
+    var MozP_bytesUnsigned = new [Uint16Array] (MozP_byteCode);
+    return MozP_bytesUnsigned;
+   }
+}
